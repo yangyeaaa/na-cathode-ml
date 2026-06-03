@@ -1,0 +1,236 @@
+{
+  "All": {
+    "average_voltage": {
+      "MAE": 0.4652,
+      "R2": 0.6834,
+      "MAE_over_std": 0.4046,
+      "sigma_y": 1.1499,
+      "n_samples": 365,
+      "n_splits": 5
+    },
+    "capacity_grav": {
+      "MAE": 24.9238,
+      "R2": 0.6061,
+      "MAE_over_std": 0.398,
+      "sigma_y": 62.6231,
+      "n_samples": 365,
+      "n_splits": 5
+    },
+    "max_delta_volume": {
+      "MAE": 0.0429,
+      "R2": 0.2329,
+      "MAE_over_std": 0.5657,
+      "sigma_y": 0.0758,
+      "n_samples": 365,
+      "n_splits": 5
+    }
+  },
+  "Mn": {
+    "average_voltage": {
+      "MAE": 0.3665,
+      "R2": 0.5965,
+      "MAE_over_std": 0.4801,
+      "sigma_y": 0.7635,
+      "n_samples": 56,
+      "n_splits": 5
+    },
+    "capacity_grav": {
+      "MAE": 33.3625,
+      "R2": 0.4556,
+      "MAE_over_std": 0.5351,
+      "sigma_y": 62.3461,
+      "n_samples": 56,
+      "n_splits": 5
+    },
+    "max_delta_volume": {
+      "MAE": 0.0517,
+      "R2": 0.3179,
+      "MAE_over_std": 0.5601,
+      "sigma_y": 0.0923,
+      "n_samples": 56,
+      "n_splits": 5
+    }
+  },
+  "V": {
+    "average_voltage": {
+      "MAE": 0.4056,
+      "R2": 0.4519,
+      "MAE_over_std": 0.5186,
+      "sigma_y": 0.7822,
+      "n_samples": 49,
+      "n_splits": 5
+    },
+    "capacity_grav": {
+      "MAE": 28.8703,
+      "R2": 0.4989,
+      "MAE_over_std": 0.4934,
+      "sigma_y": 58.514,
+      "n_samples": 49,
+      "n_splits": 5
+    },
+    "max_delta_volume": {
+      "MAE": 0.0569,
+      "R2": 0.0875,
+      "MAE_over_std": 0.6899,
+      "sigma_y": 0.0824,
+      "n_samples": 49,
+      "n_splits": 5
+    }
+  },
+  "Fe": {
+    "average_voltage": {
+      "MAE": 0.6217,
+      "R2": 0.0318,
+      "MAE_over_std": 0.6587,
+      "sigma_y": 0.9438,
+      "n_samples": 41,
+      "n_splits": 5
+    },
+    "capacity_grav": {
+      "MAE": 35.0953,
+      "R2": 0.3368,
+      "MAE_over_std": 0.6063,
+      "sigma_y": 57.882,
+      "n_samples": 41,
+      "n_splits": 5
+    },
+    "max_delta_volume": {
+      "MAE": 0.0351,
+      "R2": 0.3535,
+      "MAE_over_std": 0.6387,
+      "sigma_y": 0.0549,
+      "n_samples": 41,
+      "n_splits": 5
+    }
+  },
+  "Ni": {
+    "average_voltage": {
+      "MAE": 0.2974,
+      "R2": 0.7722,
+      "MAE_over_std": 0.3821,
+      "sigma_y": 0.7782,
+      "n_samples": 32,
+      "n_splits": 5
+    },
+    "capacity_grav": {
+      "MAE": 41.4703,
+      "R2": 0.1183,
+      "MAE_over_std": 0.6087,
+      "sigma_y": 68.1348,
+      "n_samples": 32,
+      "n_splits": 5
+    },
+    "max_delta_volume": {
+      "MAE": 0.0599,
+      "R2": 0.0085,
+      "MAE_over_std": 0.6376,
+      "sigma_y": 0.094,
+      "n_samples": 32,
+      "n_splits": 5
+    }
+  },
+  "Cr": {
+    "average_voltage": {
+      "MAE": 0.8488,
+      "R2": 0.0319,
+      "MAE_over_std": 0.7013,
+      "sigma_y": 1.2103,
+      "n_samples": 28,
+      "n_splits": 4
+    },
+    "capacity_grav": {
+      "MAE": 51.7601,
+      "R2": -0.1599,
+      "MAE_over_std": 0.7759,
+      "sigma_y": 66.711,
+      "n_samples": 28,
+      "n_splits": 4
+    },
+    "max_delta_volume": {
+      "MAE": 0.0519,
+      "R2": 0.0334,
+      "MAE_over_std": 0.7324,
+      "sigma_y": 0.0709,
+      "n_samples": 28,
+      "n_splits": 4
+    }
+  },
+  "Cu": {
+    "average_voltage": {
+      "MAE": 0.5302,
+      "R2": 0.4844,
+      "MAE_over_std": 0.4662,
+      "sigma_y": 1.1374,
+      "n_samples": 26,
+      "n_splits": 4
+    },
+    "capacity_grav": {
+      "MAE": 42.6755,
+      "R2": -0.0607,
+      "MAE_over_std": 0.7571,
+      "sigma_y": 56.3653,
+      "n_samples": 26,
+      "n_splits": 4
+    },
+    "max_delta_volume": {
+      "MAE": 0.0607,
+      "R2": 0.2474,
+      "MAE_over_std": 0.577,
+      "sigma_y": 0.1052,
+      "n_samples": 26,
+      "n_splits": 4
+    }
+  },
+  "Co": {
+    "average_voltage": {
+      "MAE": 0.5005,
+      "R2": 0.3257,
+      "MAE_over_std": 0.6012,
+      "sigma_y": 0.8325,
+      "n_samples": 25,
+      "n_splits": 4
+    },
+    "capacity_grav": {
+      "MAE": 39.7711,
+      "R2": 0.2238,
+      "MAE_over_std": 0.676,
+      "sigma_y": 58.8324,
+      "n_samples": 25,
+      "n_splits": 4
+    },
+    "max_delta_volume": {
+      "MAE": 0.0345,
+      "R2": 0.151,
+      "MAE_over_std": 0.7331,
+      "sigma_y": 0.0471,
+      "n_samples": 25,
+      "n_splits": 4
+    }
+  },
+  "Ti": {
+    "average_voltage": {
+      "MAE": 0.7878,
+      "R2": 0.0481,
+      "MAE_over_std": 0.6812,
+      "sigma_y": 1.1565,
+      "n_samples": 24,
+      "n_splits": 4
+    },
+    "capacity_grav": {
+      "MAE": 42.5398,
+      "R2": 0.3327,
+      "MAE_over_std": 0.6365,
+      "sigma_y": 66.8353,
+      "n_samples": 24,
+      "n_splits": 4
+    },
+    "max_delta_volume": {
+      "MAE": 0.0378,
+      "R2": 0.2906,
+      "MAE_over_std": 0.6868,
+      "sigma_y": 0.055,
+      "n_samples": 24,
+      "n_splits": 4
+    }
+  }
+}

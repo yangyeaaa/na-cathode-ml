@@ -1,0 +1,122 @@
+{
+  "42": {
+    "average_voltage": {
+      "MAE": 0.5103,
+      "R2": 0.5644,
+      "MAE_over_std": 0.4477,
+      "sigma_y": 1.1398
+    },
+    "capacity_grav": {
+      "MAE": 24.6546,
+      "R2": 0.6026,
+      "MAE_over_std": 0.3923,
+      "sigma_y": 62.8474
+    },
+    "max_delta_volume": {
+      "MAE": 0.0392,
+      "R2": 0.3201,
+      "MAE_over_std": 0.5117,
+      "sigma_y": 0.0766
+    }
+  },
+  "43": {
+    "average_voltage": {
+      "MAE": 0.5168,
+      "R2": 0.5637,
+      "MAE_over_std": 0.4534,
+      "sigma_y": 1.1398
+    },
+    "capacity_grav": {
+      "MAE": 26.3411,
+      "R2": 0.5574,
+      "MAE_over_std": 0.4191,
+      "sigma_y": 62.8474
+    },
+    "max_delta_volume": {
+      "MAE": 0.0405,
+      "R2": 0.2366,
+      "MAE_over_std": 0.5286,
+      "sigma_y": 0.0766
+    }
+  },
+  "44": {
+    "average_voltage": {
+      "MAE": 0.5042,
+      "R2": 0.5721,
+      "MAE_over_std": 0.4424,
+      "sigma_y": 1.1398
+    },
+    "capacity_grav": {
+      "MAE": 24.6236,
+      "R2": 0.5673,
+      "MAE_over_std": 0.3918,
+      "sigma_y": 62.8474
+    },
+    "max_delta_volume": {
+      "MAE": 0.0396,
+      "R2": 0.267,
+      "MAE_over_std": 0.5168,
+      "sigma_y": 0.0766
+    }
+  },
+  "45": {
+    "average_voltage": {
+      "MAE": 0.5167,
+      "R2": 0.5572,
+      "MAE_over_std": 0.4533,
+      "sigma_y": 1.1398
+    },
+    "capacity_grav": {
+      "MAE": 24.5482,
+      "R2": 0.5989,
+      "MAE_over_std": 0.3906,
+      "sigma_y": 62.8474
+    },
+    "max_delta_volume": {
+      "MAE": 0.0385,
+      "R2": 0.3011,
+      "MAE_over_std": 0.503,
+      "sigma_y": 0.0766
+    }
+  },
+  "46": {
+    "average_voltage": {
+      "MAE": 0.522,
+      "R2": 0.5664,
+      "MAE_over_std": 0.458,
+      "sigma_y": 1.1398
+    },
+    "capacity_grav": {
+      "MAE": 26.3161,
+      "R2": 0.556,
+      "MAE_over_std": 0.4187,
+      "sigma_y": 62.8474
+    },
+    "max_delta_volume": {
+      "MAE": 0.0392,
+      "R2": 0.3189,
+      "MAE_over_std": 0.5116,
+      "sigma_y": 0.0766
+    }
+  },
+  "47": {
+    "average_voltage": {
+      "MAE": 0.5021,
+      "R2": 0.5641,
+      "MAE_over_std": 0.4406,
+      "sigma_y": 1.1398
+    },
+    "capacity_grav": {
+      "MAE": 25.5368,
+      "R2": 0.56,
+      "MAE_over_std": 0.4063,
+      "sigma_y": 62.8474
+    },
+    "max_delta_volume": {
+      "MAE": 0.0413,
+      "R2": 0.2174,
+      "MAE_over_std": 0.5391,
+      "sigma_y": 0.0766
+    }
+  }
+}

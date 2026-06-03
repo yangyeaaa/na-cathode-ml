@@ -1,0 +1,20 @@
+{
+  "average_voltage": {
+    "MAE": 0.5,
+    "R2": 0.5922,
+    "MAE_over_std": 0.4387,
+    "sigma_y": 1.1398
+  },
+  "capacity_grav": {
+    "MAE": 25.2123,
+    "R2": 0.5636,
+    "MAE_over_std": 0.4012,
+    "sigma_y": 62.8474
+  },
+  "max_delta_volume": {
+    "MAE": 0.0385,
+    "R2": 0.3234,
+    "MAE_over_std": 0.5019,
+    "sigma_y": 0.0766
+  }
+}

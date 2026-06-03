@@ -1,0 +1,140 @@
+% ============================================================
+% Methods chapter clarifications — LaTeX-ready inserts
+% ============================================================
+% 目的: 在论文 §2 Methods 中加入若干必要的技术澄清,
+%       预先回应审稿人会问的 4 个问题:
+%       (1) Scaler 何时何处 fit?
+%       (2) RBF 中 gamma 的物理含义是什么?
+%       (3) MiniRoost 到底是不是 Roost?
+%       (4) Subset assignment 用了什么计数方式?
+% ============================================================
+
+% ------------------------------------------------------------
+% INSERT 1: 在 §2.1 Dataset Construction 末尾,
+%           说明 subset assignment 的 dominant counting
+% ------------------------------------------------------------
+% Replace original sentence:
+%   "For per-chemistry subset analysis (Section 2.5), each entry
+%    was assigned to a single dominant transition-metal class based
+%    on the most abundant 3d-4d transition element in the discharged-
+%    state formula."
+% With:
+
+For per-chemistry subset analysis (Section~2.5), each entry was
+assigned to a single dominant transition-metal (TM) class. Formally,
+given a discharged-state composition $\mathrm{Na}_x\mathrm{TM}_1^{a_1}
+\mathrm{TM}_2^{a_2}\cdots$ with normalised molar fractions $f_i =
+a_i / \sum_j a_j$, the dominant TM is
+\begin{equation}
+\mathrm{TM}^* = \mathop{\arg\max}_{i \in \mathcal{T}}\, f_i,
+\end{equation}
+where $\mathcal{T} = \{\text{Mn, V, Fe, Ni, Cr, Cu, Co, Ti}\}$.
+Ties (e.g.\ Na$_2$TiFe(PO$_4$)$_3$ with $f_{\mathrm{Ti}} =
+f_{\mathrm{Fe}}$) are broken alphabetically. This single-assignment
+convention ensures that the per-TM subset sample counts are mutually
+exclusive and sum exactly to the number of TM-containing entries
+($281$ of $365$), avoiding the double-counting bias inherent in
+formula-substring matching.
+
+% ------------------------------------------------------------
+% INSERT 2: 在 §2.2 Featurization 中,
+%           RBF gamma 的物理含义
+% ------------------------------------------------------------
+% Replace original sentence:
+%   "where d_ij is the distance between atoms i and j, mu_k is the
+%    k-th RBF centre (uniformly spaced between 0 and 8 Å), and
+%    gamma = 10 is the basis width."
+% With:
+
+where $d_{ij}$ is the interatomic distance, $\mu_k$ are the $40$
+RBF centres uniformly spaced over $[0, 8]\,\text{\AA}$ (centre
+spacing $\Delta\mu = 0.205\,\text{\AA}$), and $\gamma =
+10\,\text{\AA}^{-2}$ is the inverse-bandwidth parameter such that
+each Gaussian basis has standard deviation $\sigma = 1/\sqrt{2\gamma}
+\approx 0.224\,\text{\AA}$. The choice $\sigma \approx \Delta\mu$
+ensures sufficient overlap between adjacent bases without
+overcomplete redundancy, following the convention of the original
+CGCNN~\cite{xie2018}.
+
+% ------------------------------------------------------------
+% INSERT 3: 在 §2.3.2 MiniRoost 段,
+%           澄清 MiniRoost 与原版 Roost 的关系
+% ------------------------------------------------------------
+% Replace original sentence:
+%   "MiniRoost is a simplified implementation of the Roost
+%    architecture [21], retaining the core fraction-weighted
+%    attention-pooling design but reducing the parameter count..."
+% With:
+
+MiniRoost is a Roost-inspired composition-attention model, drawing
+on the element-graph idea introduced by Goodall and Lee~\cite{roost}
+but with two simplifications appropriate to the $N = 365$ sample
+regime. First, the architecture comprises a single multi-head
+self-attention layer over element embeddings rather than the
+fully-connected element-interaction message-passing of the original
+Roost. Second, the readout is a molar-fraction-weighted sum-pool
+(Eq.~\ref{eq:roost-pool}) over post-attention element embeddings,
+rather than the learned attention-as-weight scheme of~\cite{roost}.
+The total parameter count ($\sim$25\,K) is roughly an order of
+magnitude smaller than the published Roost configuration, which we
+verified empirically prevents overfitting at $N = 365$ in
+preliminary tests. We refer to this model as "MiniRoost" in
+recognition of the architectural ancestry while acknowledging the
+substantive differences from the original implementation.
+
+% ------------------------------------------------------------
+% INSERT 4: 在 §2.4 Model training and evaluation,
+%           Scaler 的 per-fold fit 说明
+% ------------------------------------------------------------
+% Insert after the existing 5-fold CV description:
+
+To eliminate target-distribution leakage between training and
+validation folds, the target \texttt{StandardScaler} used by all
+neural models is fitted on each training-fold subset and applied
+to the held-out validation fold; the fitted scaler is also used to
+inverse-transform predictions before metric computation. The
+feature \texttt{StandardScaler} for Random Forest is similarly
+fitted per fold. Strictly, Random Forest is insensitive to
+feature scaling, but per-fold fitting is preserved as a uniform
+protocol for cross-model comparability. The dimensionless error
+metric $\mathrm{MAE}/\sigma_y$ uses $\sigma_y$ computed on the
+\emph{full dataset} rather than per-fold, to enable cross-target
+and cross-fold comparability.
+
+% ------------------------------------------------------------
+% INSERT 5: 在 §2.4 末尾 (Multi-seed reporting),
+%           明确多种子设置
+% ------------------------------------------------------------
+% Replace existing sentence:
+%   "MiniCGCNN was additionally trained over six independent runs
+%    with distinct seed configurations: multi-task runs with seeds
+%    and a single-task run with seed 42 evaluating only ΔVolume."
+% With:
+
+To quantify random-seed sensitivity in deep model training---a
+known but rarely-reported limitation of small-data ML
+benchmarks~\cite{dunn2020}---MiniCGCNN was evaluated over six
+independent multi-task training runs with seeds
+$\{42, 43, 44, 45, 46, 47\}$, each performed end-to-end under the
+5-fold cross-validation protocol described above (i.e.\ 30
+independent model fits per seed group). Per-run metrics are listed
+in Table~S4. We additionally trained a single-task variant of
+MiniCGCNN restricted to $\Delta$Volume prediction with seed $42$,
+to verify that the multi-task loss balance does not bottleneck
+the $\Delta$Volume head; the single-task $\Delta$Volume $R^2$ of
+0.29 closely matches the six-seed multi-task mean of 0.28, ruling
+out task-imbalance as the explanation for the bounded
+$\Delta$Volume performance.
+
+% ------------------------------------------------------------
+% INSERT 6: 在 §2.5 Per-chemistry subset analysis 末尾,
+%           增加 sample-size 限制的方法学说明
+% ------------------------------------------------------------
+% After the existing description of 5-fold CV:
+
+For subsets with $n < 30$, we use $k$-fold CV with $k = \max(3,
+n/6)$ rather than $k = 5$, to ensure that each validation fold
+retains at least four samples. This adjustment, while preserving
+the protocol of within-subset CV, prevents single-sample folds
+that would inflate metric variance; the resulting fold counts are
+listed in Table~S3.

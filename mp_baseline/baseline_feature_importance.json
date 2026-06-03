@@ -1,0 +1,62 @@
+[
+  {
+    "feature": "MagpieData mean CovalentRadius",
+    "importance": 0.22717101329003714
+  },
+  {
+    "feature": "MagpieData mean Electronegativity",
+    "importance": 0.11572524620114369
+  },
+  {
+    "feature": "MagpieData mean MeltingT",
+    "importance": 0.07043398492934648
+  },
+  {
+    "feature": "MagpieData mean Row",
+    "importance": 0.041069249256474184
+  },
+  {
+    "feature": "MagpieData avg_dev NUnfilled",
+    "importance": 0.03608559779003006
+  },
+  {
+    "feature": "MagpieData maximum Number",
+    "importance": 0.03457779260715903
+  },
+  {
+    "feature": "MagpieData maximum AtomicWeight",
+    "importance": 0.033511937113379006
+  },
+  {
+    "feature": "MagpieData mean Column",
+    "importance": 0.02769332285132207
+  },
+  {
+    "feature": "MagpieData avg_dev MeltingT",
+    "importance": 0.027644876072123722
+  },
+  {
+    "feature": "MagpieData mean GSvolume_pa",
+    "importance": 0.02369395427576507
+  },
+  {
+    "feature": "MagpieData avg_dev CovalentRadius",
+    "importance": 0.01962884630954237
+  },
+  {
+    "feature": "MagpieData range AtomicWeight",
+    "importance": 0.015085951805126398
+  },
+  {
+    "feature": "MagpieData mean NUnfilled",
+    "importance": 0.014094262967435912
+  },
+  {
+    "feature": "MagpieData maximum MeltingT",
+    "importance": 0.013993190156372438
+  },
+  {
+    "feature": "MagpieData range MeltingT",
+    "importance": 0.012510133213815864
+  }
+]
